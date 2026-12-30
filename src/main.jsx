@@ -99,7 +99,7 @@ function App() {
   return (
     <div className="app">
       <aside>
-        <h2>INVEST.AI</h2>
+        <h2>Invest.AI</h2>
         {PAGES.map(p => <button key={p} className={p === page ? "on" : ""} onClick={() => setPage(p)}>{p}</button>)}
       </aside>
       <main>
