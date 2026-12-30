@@ -1,22 +1,41 @@
-# Where did my money go?
+# 💸 Where Did My Money Go?
 
-A personal finance dashboard that turns a statement CSV into charts, budgets and AI guidance.
+Turn a bank or UPI statement into a clear picture of your spending.
 
-## Features
-- Money in, money out and net cash flow
-- Charts by category and month
-- Transaction search, categorising and CSV export
-- Monthly budget planner
-- Gemini-powered money assistant
+**🔗 Live demo:** https://personalfinance-dun.vercel.app/
 
-## Built with
-React, Vite, Recharts, Python (local) and a Vercel function (online).
+## ✨ Features
+- 📊 Money in, money out, net cash flow and savings rate
+- 📈 Cash flow, category and monthly spending charts
+- 🔍 Transaction search, manual categorising and CSV export
+- 🎯 Monthly budget planner with progress bars
+- 🤖 AI money analyst powered by Google Gemini
 
-## Run locally
-1. `npm install`
-2. Create `.env` containing `GEMINI_API_KEY=your_key`
-3. `npm run dev -- --open`
-4. Upload `sample.csv` (made-up data)
+## 🛠️ Tech stack
+React · Vite · Recharts · Python (local AI server) · Vercel Functions
 
-## Privacy
-The CSV is read in your browser. Questions, totals and the largest amounts are sent to Google Gemini. This is not professional CA advice.
+## 🚀 Try it
+Open the live demo and upload [sample.csv](sample.csv), which contains made-up data.
+
+## 📄 CSV format
+| Column | Example |
+|---|---|
+| Date | 2026-12-02 |
+| Transaction Details | Paid to Uber |
+| Transaction Type | DEBIT or CREDIT |
+| Amount | 230 |
+
+## 💻 Run locally
+You need Node.js and Python 3.
+
+    git clone https://github.com/65lokesh/Personalfinance.git
+    cd Personalfinance
+    npm install
+    echo "GEMINI_API_KEY=your_key" > .env
+    npm run dev -- --open
+
+## 🔒 Privacy
+Your CSV is read in your browser. When you ask the AI, your question, totals and largest payment amounts are sent to Google Gemini.
+
+## ⚠️ Disclaimer
+This gives general guidance and is not a substitute for advice from a Chartered Accountant.
